@@ -42,9 +42,10 @@ For Router Configuration (CLI):<br>
 ________________________________________
 # Output (Screenshots / Ping Results)
 
+## •	Connectivity between two PCs<br>
 <img width="1220" height="812" alt="Screenshot 2025-08-22 091355" src="https://github.com/user-attachments/assets/b1bd8ebe-e2f9-478d-9227-54cb0c0b0408" />
 
-
+## •	Successful ping between PC0 and PC1<br>
 <img width="868" height="412" alt="image" src="https://github.com/user-attachments/assets/d61ef3c7-4109-4fe5-86df-382eb0708065" />
 
 
